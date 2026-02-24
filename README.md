@@ -33,6 +33,31 @@ Before running the project, make sure you have the following installed on your m
    
    The application will start locally on port **8084**.
 
+3. **Run using Shell Scripts (Docker)**  
+   The project includes shell scripts to simplify the full build and deployment process:
+   - `build.sh`: Builds the application using Maven and starts all services (App and MongoDB) in Docker.
+   - `update_service.sh`: Rebuilds the application using Maven and restarts only the app container.
+
+   Depending on your operating system, here is how you can execute them:
+
+    **macOS / Linux:**
+    Open your terminal and run the following commands:
+    ```bash
+    # Make the scripts executable (only needed once)
+    chmod +x build.sh update_service.sh
+    
+    # Run the desired script
+    ./build.sh
+    ```
+
+    **Windows:**
+    Windows does not natively support `.sh` scripts in Command Prompt or standard PowerShell. You will need to use a terminal emulator like **Git Bash** (installed with Git for Windows) or **WSL (Windows Subsystem for Linux)**:
+    1. Open **Git Bash** in the project root directory.
+    2. Run the script just like on Linux/macOS:
+    ```bash
+    ./build.sh
+    ```
+
 ## How to Import the Postman Collection
 
 The project includes a Postman collection to test the available REST API endpoints.
